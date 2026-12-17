@@ -95,11 +95,11 @@ xeus = [{ name = "xeus-python", marker = "platform_machine != 'aarch64' or sys_p
 
 [[package]]
 name = "almond-scalafmt"
-version = "0.2.0"
+version = "0.3.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e9/de/83ac82c6135cf4f32c1189dfb811f4dd949474ac96f363b0a67d61c74e93/almond_scalafmt-0.2.0.tar.gz", hash = "sha256:bd46f0428ff925800e96cf20375df32195a1bbdb79c0644f2f7200a48ccdbf78", size = 1347816, upload-time = "2026-10-02T23:34:16.682Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/99/c306c5f929169d37ad840e62ac7c48cf052f38671f30f0a7cdfeed0c6dae/almond_scalafmt-0.3.0.tar.gz", hash = "sha256:16a4183e1a0494a46008e955aa20b70f116bfee2d1d3309a30abb01a68cb4f31", size = 387505, upload-time = "2026-12-09T18:56:52.423Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ee/02/9f2a4d1e3999c642dfcd646a568a1094b8f3ec9c4bbbfab103c4e05955d4/almond_scalafmt-0.2.0-py3-none-any.whl", hash = "sha256:8f6cb9e48707ba96b6e0313b0940cc9790fb51c9633192a529712d1b343160f5", size = 18776, upload-time = "2026-10-02T23:34:15.032Z" },
+    { url = "https://files.pythonhosted.org/packages/63/14/63d7516dde00f6f54a8b2aafbc6cd94024fec582ef4ed95bc865befe2306/almond_scalafmt-0.3.0-py3-none-any.whl", hash = "sha256:ab16b7c0a1aebb4a6019d571056c8475f7bcedc14d26432a880e31a1905c36ee", size = 20888, upload-time = "2026-12-09T18:56:50.004Z" },
 ]
 
 [[package]]
