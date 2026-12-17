@@ -9,7 +9,7 @@ ARG LOCAL_IVY=no
 
 # Pinned by digest, so that rebuilding an almond version gives the same base image, and that a tag
 # moved on quay.io can't change what ends up in the images (Dependabot updates it)
-FROM quay.io/jupyter/base-notebook:lab-4.6.6@sha256:b541d0aaf3f09f690952e3022807481b0284048fb823f951af423606894981e1 as coursier_base
+FROM quay.io/jupyter/base-notebook:lab-4.7.0@sha256:5fc410c625424d1944d5670266a1686adba8c19d953e09d6e3d47c419af1257a as coursier_base
 
 USER root
 
